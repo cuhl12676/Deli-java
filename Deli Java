@@ -1,9 +1,11 @@
 import java.io.*;
+
 public class Deli
 {
+
 public static void main(String[] args) throws IOException
 {
-BufferedReader keyboard = new BufferedReader(new InputStreamReader(System.in));
+	BufferedReader keyboard = new BufferedReader(new InputStreamReader(System.in));
 
 	String sandwich, bread, condiment, drink;
 	double tab;
